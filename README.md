@@ -6,7 +6,7 @@
 
 LAD is an independent international community of people of different nationalities and generations, united by the
 history, culture and language of Russia and the peoples of the former USSR. LAD is open to people of any nationality
-and language, in any country. The first branch is in Windhoek, Namibia; other countries follow.
+and language, in any country. The first branch is in Windhoek, Namibia.
 
 In Russian, «лад» means harmony, peace and friendship.
 
